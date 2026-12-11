@@ -1,0 +1,2 @@
+# Mini-project3-OrangeHRM-Enterprise-E2E-Test-Automation-Framework
+A scalable, Behavior-Driven Development (BDD) end-to-end test automation framework built with **Playwright (Python)**, **Pytest-BDD**, and the **Page Object Model (POM)** design pattern. It automates complete business workflows across all **13 core modules** of the OrangeHRM enterprise application with automated HD video recording, full
